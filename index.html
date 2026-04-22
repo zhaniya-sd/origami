@@ -2,83 +2,92 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DIY: Do It Yourself</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <h1>DIY: Do It Yourself</h1>
-        <p>Добро пожаловать!</p>
+        <input type="checkbox" id="menu-check">
+        
+        <div class="header-line">
+            <label for="menu-check" class="burger-btn">
+                <span></span><span></span><span></span>
+            </label>
+            <h1 class="logo">DIY</h1>
+            <div style="width: 30px;"></div> </div>
+
+        <nav class="mobile-menu">
+            <h2 style="padding-left: 20px; color: #DCB6F7;">Навигация</h2>
+            <a href="#origami"><label for="menu-check">Инструкции Оригами</label></a>
+            <a href="#mosaic"><label for="menu-check">Наборы Мозаики</label></a>
+            <a href="#games"><label for="menu-check">Про Игры и Досуг</label></a>
+            <a href="#registration"><label for="menu-check">Регистрация</label></a>
+            
+            <label for="menu-check" class="close-zone">← Закрыть меню</label>
+        </nav>
     </header>
 
-    <main class="main-content">
-        <img src="origami/main_crane.jpg" alt="Главная картинка" class="main-img">
+    <main>
+        <img src="origami/main_crane.jpg" alt="DIY Главная" class="hero-img">
 
-        <div class="cards-container">
+        <div class="cards-box">
             <div class="card">
                 <h3>Оригами</h3>
-                <button class="btn">Открыть</button>
+                <a href="https://ru.wikipedia.org/wiki/Оригами" target="_blank" class="btn">Википедия</a>
             </div>
             <div class="card">
                 <h3>Мозаика</h3>
-                <button class="btn">Открыть</button>
+                <a href="https://ru.wikipedia.org/wiki/Мозаика" target="_blank" class="btn">Подробнее</a>
             </div>
             <div class="card">
                 <h3>Игры</h3>
-                <button class="btn">Открыть</button>
+                <a href="https://ru.wikipedia.org/wiki/Настольная_игра" target="_blank" class="btn">Об играх</a>
             </div>
         </div>
 
-        <section class="slider-section">
+        <section id="origami" class="content-section">
             <h2>Инструкции Оригами</h2>
-            <div class="slider-container">
-                <div class="slider-item">
-                    <img src="origami/bat.jpg" alt="Летучая мышь">
-                    <p>Летучая мышь</p>
-                </div>
-                <div class="slider-item">
-                    <img src="origami/dragon.jpg" alt="Дракон">
-                    <p>Дракон</p>
-                </div>
-                <div class="slider-item">
-                    <img src="origami/lily.jpg" alt="Лилия">
-                    <p>Лилия</p>
-                </div>
-                <div class="slider-item">
-                    <img src="origami/lotus.jpg" alt="Лотос">
-                    <p>Лотос</p>
-                </div>
+            <div class="grid-container">
+                <div class="item"><img src="origami/bat.jpg"><p>Летучая мышь</p></div>
+                <div class="item"><img src="origami/dragon.jpg"><p>Дракон</p></div>
+                <div class="item"><img src="origami/lily.jpg"><p>Лилия</p></div>
+                <div class="item"><img src="origami/lotus.jpg"><p>Лотос</p></div>
+                <div class="item"><img src="origami/yellow_stars.jpg"><p>Звездочки</p></div>
             </div>
         </section>
 
-        <section class="slider-section">
-            <h2>Наборы Мозаики</h2>
-            <div class="slider-container">
-                <div class="slider-item">
-                    <img src="origami/diamond_mosaic.jpg" alt="Мозаика 1">
-                    <p>Пейзаж</p>
-                </div>
-                <div class="slider-item">
-                    <img src="origami/diamond_mosaic1.jpg" alt="Мозаика 2">
-                    <p>Абстракция</p>
-                </div>
-                <div class="slider-item">
-                    <img src="origami/kitten.jpg" alt="Котенок">
-                    <p>Котенок</p>
-                </div>
+        <section id="mosaic" class="content-section">
+            <h2>Алмазная мозаика</h2>
+            <div class="grid-container">
+                <div class="item"><img src="origami/diamond_mosaic.jpg"><p>Пейзаж</p></div>
+                <div class="item"><img src="origami/diamond_mosaic1.jpg"><p>Узоры</p></div>
+                <div class="item"><img src="origami/kitten.jpg"><p>Котенок</p></div>
             </div>
         </section>
 
+        <section id="games" class="content-section">
+            <h2>Игры и Интеллектуальный досуг</h2>
+            <div class="text-info">
+                <p>Хобби — это лучший способ защитить мозг от повседневного стресса. Сборка пазлов развивает пространственное мышление, а головоломки тренируют нейропластичность. DIY-культура помогает нам вернуться к осязаемым вещам и почувствовать радость созидания.</p>
+            </div>
+        </section>
+
+        <section id="registration" class="content-section">
+            <form class="reg-form">
+                <h2>Регистрация</h2>
+                <input type="text" class="input-field" placeholder="Ваше имя">
+                <input type="email" class="input-field" placeholder="Ваш Email">
+                <input type="password" class="input-field" placeholder="Придумайте пароль">
+                <button type="submit" class="btn-submit">Создать аккаунт</button>
+            </form>
+        </section>
     </main>
 
-    <form class="reg-form">
-        <h2>Регистрация</h2>
-        <input type="text" class="input-field" placeholder="Ваше имя">
-        <input type="email" class="input-field" placeholder="Ваш Email">
-        <input type="password" class="input-field" placeholder="Придумайте пароль">
-        <button type="submit" class="btn">Создать аккаунт</button>
-    </form>
+    <footer style="padding: 40px; color: #ccc;">
+        <p>© 2026 DIY: Do It Yourself</p>
+    </footer>
 
 </body>
 </html>
