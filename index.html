@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DIY: Do It Yourself</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.css">
 </head>
 <body>
 
@@ -20,18 +21,20 @@
 
         <nav class="mobile-menu">
             <h2 style="padding-left: 20px; color: #DCB6F7;">Навигация</h2>
-            <a href="#origami"><label for="menu-check">Инструкции Оригами</label></a>
-            <a href="#mosaic"><label for="menu-check">Наборы Мозаики</label></a>
-            <a href="#games"><label for="menu-check">Про Игры и Досуг</label></a>
-            <a href="#registration"><label for="menu-check">Регистрация</label></a>
+            <a href="#origami">Инструкции Оригами</a>
+            <a href="#mosaic">Наборы Мозаики</a>
+            <a href="#games">Про Игры и Досуг</a>
+            <a href="#registration">Регистрация</a>
             
             <label for="menu-check" class="close-zone">← Закрыть меню</label>
         </nav>
     </header>
 
     <main>
-        <img src="origami/main_crane.jpg" alt="DIY Главная" class="hero-img">
-
+        <div class="hero-block">
+            <img src="origami/main_crane.jpg" alt="DIY Главная" class="hero-img">
+        </div>
+    
         <div class="cards-box">
             <div class="card">
                 <h3>Оригами</h3>
@@ -49,18 +52,18 @@
 
         <section id="origami" class="content-section">
             <h2>Инструкции Оригами</h2>
-            <div class="grid-container">
-                <div class="item"><img src="origami/bat.jpg"><p>Летучая мышь</p></div>
-                <div class="item"><img src="origami/dragon.jpg"><p>Дракон</p></div>
-                <div class="item"><img src="origami/lily.jpg"><p>Лилия</p></div>
-                <div class="item"><img src="origami/lotus.jpg"><p>Лотос</p></div>
-                <div class="item"><img src="origami/yellow_stars.jpg"><p>Звездочки</p></div>
+            <div class="bxslider">
+                <div><img src="origami/bat.jpg" title="Летучая мышь"></div>
+                <div><img src="origami/dragon.jpg" title="Дракон"></div>
+                <div><img src="origami/lily.jpg" title="Лилия"></div>
+                <div><img src="origami/lotus.jpg" title="Лотос"></div>
+                <div><img src="origami/yellow_stars.jpg" title="Звездочки"></div>
             </div>
         </section>
 
         <section id="mosaic" class="content-section">
             <h2>Алмазная мозаика</h2>
-            <div class="grid-container">
+            <div class="grid-container slider">
                 <div class="item"><img src="origami/diamond_mosaic.jpg"><p>Пейзаж</p></div>
                 <div class="item"><img src="origami/diamond_mosaic1.jpg"><p>Узоры</p></div>
                 <div class="item"><img src="origami/kitten.jpg"><p>Котенок</p></div>
@@ -89,5 +92,8 @@
         <p>© 2026 DIY: Do It Yourself</p>
     </footer>
 
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/bxslider/4.2.12/jquery.bxslider.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
